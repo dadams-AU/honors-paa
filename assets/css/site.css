@@ -242,7 +242,7 @@ main:focus { outline: none; }
 }
 .faq summary, .req-summary summary {
   cursor: pointer; padding: 1rem 1.25rem; font-weight: 500; font-size: 1.05rem;
-  list-style-position: outside;
+  list-style-position: inside;
 }
 .faq summary:hover, .req-summary summary:hover { background: var(--band); }
 .faq-answer, .req-summary > div, .req-summary > p { padding: 0 1.25rem 1rem; }
