@@ -1,0 +1,30 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-title">Pi Alpha Alpha at Cal State Fullerton</p>
+      <ul class="footer-links">
+        <li><a href="https://pialphaalpha.org/">Pi Alpha Alpha national office</a></li>
+        <li><a href="https://pialphaalpha.org/chapter-activities/">Chapter activities nationwide</a></li>
+        <li><a href="https://hss.fullerton.edu/paj/pi_alpha_alpha.aspx">Pi Alpha Alpha on the CSUF site</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-title">Contact</p>
+      <ul class="footer-links">
+        <li><a href="{{ site.advisor.url }}">{{ site.advisor.name }}, {{ site.advisor.role }}</a></li>
+        <li><a href="mailto:{{ site.advisor.email }}">{{ site.advisor.email }}</a></li>
+        <li><a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a></li>
+        <li><a href="{{ '/tou.html' | relative_url }}">Terms of Use</a></li>
+      </ul>
+    </div>
+    <div class="footer-mark">
+      <a href="https://www.fullerton.edu">
+        <picture>
+          <source srcset="{{ '/images/CalStateFullerton-reversed-R.png' | relative_url }}" media="(prefers-color-scheme: dark)">
+          <img src="{{ '/images/CalStateFullerton-color-R.png' | relative_url }}" alt="Cal State Fullerton website" width="200" height="32">
+        </picture>
+      </a>
+      <p class="copyright">Copyright © {{ site.time | date: "%Y" }} {{ site.advisor.name }}</p>
+    </div>
+  </div>
+</footer>
