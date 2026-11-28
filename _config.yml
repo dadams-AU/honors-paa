@@ -1,0 +1,33 @@
+# Site settings for paa.csuf.club (built by Jekyll on GitHub Pages).
+# Each semester, update _data/cycle.yml. Officers and events live in
+# _data/officers.yml and _data/events.yml.
+title: Pi Alpha Alpha
+society_long: Global Honor Society for Public Affairs and Administration
+chapter: Cal State Fullerton
+description: >-
+  Pi Alpha Alpha, the Global Honor Society for Public Affairs and
+  Administration, at Cal State Fullerton. Eligibility, deadlines and the
+  membership application.
+url: https://paa.csuf.club
+baseurl: ""
+lang: en
+advisor:
+  name: David P. Adams
+  role: Faculty Advisor
+  email: dpadams@fullerton.edu
+  url: https://dadams.io
+formspree_endpoint: https://formspree.io/f/xyekljzd
+fee: "$75"
+
+markdown: kramdown
+exclude:
+  - README.md
+  - WARP.md
+  - ACCESSIBILITY-REPORT.md
+  - LICENSE
+  - package.json
+  - package-lock.json
+  - test-accessibility.js
+  - node_modules
+  - Gemfile
+  - Gemfile.lock

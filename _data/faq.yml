@@ -1,0 +1,64 @@
+# Frequently asked questions, shown on the home page.
+# Each id becomes a link: https://paa.csuf.club/#faq-<id>
+# Answers may use simple HTML such as <strong>.
+
+- id: when-to-apply
+  q: "When can I submit my application for Pi Alpha Alpha (ΠΑΑ)?"
+  a: >-
+    Great question! We welcome new member applications during both
+    <strong>Fall and Spring semesters</strong>. Check back at the start of
+    each semester for the application link and deadline. Unfortunately, we're
+    not able to process applications during Summer sessions, but we look
+    forward to reviewing your application in the Fall or Spring!
+- id: decision
+  q: "I already submitted my application. When will I hear if I am accepted?"
+  a: >-
+    Thanks for applying! We review all applications together after the
+    deadline closes. You can expect to receive an email from the chapter about
+    your application status <strong>approximately one week after the
+    deadline</strong>. We appreciate your patience as we carefully review each
+    application to ensure we're honoring the high standards of our
+    organization.
+- id: gpa-below
+  q: "My GPA is just below the qualification GPA. Can I still join?"
+  a: >-
+    We appreciate your interest in Pi Alpha Alpha! Unfortunately, we must
+    follow the GPA standards established by the Global Honor Society, so we
+    can only accept students who currently meet the minimum requirements.
+    <strong>The good news?</strong> You can apply in a future semester once
+    your GPA meets the qualifications. Keep up the great work in your classes,
+    and we hope to see your application soon!
+- id: units-in-progress
+  q: "If you count the classes I'm currently taking, then I have the required number of units. Can I join now?"
+  a: >-
+    You're almost there! Membership eligibility is based on <strong>completed
+    units only</strong>, not courses in progress. However, once you finish
+    this semester and meet the unit requirement, you'll be eligible to apply
+    next semester. We're excited that you're working toward joining our
+    chapter!
+- id: missed-deadline
+  q: "I missed the deadline for this semester; can you still take my application?"
+  a: >-
+    We understand how busy student life can be! Unfortunately, we can't accept
+    late applications because we need to process all paperwork and submit it
+    to the national office on a strict timeline. <strong>But don't
+    worry!</strong> We'd love to receive your application next semester. Set a
+    reminder for yourself at the start of next term, and we'll be ready to
+    review your application then.
+- id: graduating
+  q: "I'll have the qualifying GPA for Pi Alpha Alpha at the end of the semester I graduate. Can I still join?"
+  a: >-
+    <strong>Absolutely!</strong> You're still eligible to join Pi Alpha Alpha
+    as a CSUF graduate as long as you meet the GPA requirements. Don't let
+    your graduation status hold you back from this recognition—go ahead and
+    submit your application! You've earned the right to be recognized for your
+    achievements.
+- id: cords
+  q: "When do I get my commencement cords and pin?"
+  a: >-
+    We're excited to celebrate your achievement with you! New members receive
+    their honor cords and membership pin at our <strong>annual spring
+    banquet</strong> at the end of the Spring semester—it's a wonderful event
+    where we recognize our newest members! Can't make it to the banquet? No
+    problem! The chapter advisor will send you instructions via email for
+    picking up your items afterward.
