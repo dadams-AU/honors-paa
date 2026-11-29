@@ -7,4 +7,11 @@
 #   photo: "jordan-lee.jpg"
 #
 # An empty list shows "Officers will be listed here soon."
-[]
+- name: "Katie Oftelie"
+  role: "President"
+- name: "Jessica Rumbo"
+  role: "Vice President"
+- name: "Julianna Conklin"
+  role: "Treasurer"
+- name: "Jensen Li"
+  role: "Secretary"
